@@ -15,6 +15,6 @@ public class Factorial {
 
         long answer = findFactorial(num);
 
-        System.out.println("Factorial of " + num + " is: " + answer);
+        System.out.println("Fact of " + num + " is: " + answer);
     }
 }
